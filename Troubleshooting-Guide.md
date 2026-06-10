@@ -7,3 +7,8 @@
 
 ## Logging out
 <img width="925" height="461" alt="image" src="https://github.com/user-attachments/assets/0355189e-d645-47dd-b6da-94eee69f5cf2" />
+
+
+# Further Help
+**Still experiencing problems?**
+See the [3-PL issues github page](https://github.com/Ghost-Robotic/3-PL/issues) to see if anyone has had similar problems or open a new issue for more support.
