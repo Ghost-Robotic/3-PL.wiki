@@ -37,3 +37,9 @@
 5. Using the dropdown enter the access level you would like to give them
 6. Enter in a temporary password (this can be changed by the user later)
 7. Click Save
+
+
+## Viewing compatible filaments
+1. navigate to printer page
+2. click on printer models at the top of the page if you can't see the table
+3. on the right side of the row for a printer there is a dropdown, clicking it will bring up all filaments
