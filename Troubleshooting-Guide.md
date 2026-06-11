@@ -21,6 +21,10 @@
 
 <img width="694" height="346" alt="image" src="https://github.com/user-attachments/assets/0355189e-d645-47dd-b6da-94eee69f5cf2" />
 
+# Other
+**I added/edited log/printer/filament/account but I can't see any changes**
+Trying restarting the program
+
 
 # Further Help
 **Still experiencing problems?**
